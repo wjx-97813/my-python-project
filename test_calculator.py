@@ -2,7 +2,7 @@ import pytest
 from calculator import add, sub, mul, div
 
 def test_add():
-    assert add(1, 2) == 3
+    assert add(1, 2) == 99
 
 def test_sub():
     assert sub(5, 2) == 3
